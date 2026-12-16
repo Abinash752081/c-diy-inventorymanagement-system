@@ -1,0 +1,18 @@
+# Compiled executable
+inventory_gui.exe
+
+# Runtime data
+inventory.csv
+sales.csv
+bills.csv
+bills.txt
+counter.txt
+
+# Windows build and system files
+*.o
+*.obj
+*.pdb
+*.ilk
+*.log
+Thumbs.db
+.DS_Store
