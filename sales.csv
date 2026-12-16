@@ -1,0 +1,3 @@
+BillNo,Date,ProductID,Product,Qty,Rate,Amount
+1001,03-12-2026,101,Key Ring,5,10.00,50.00
+1002,05-12-2026,101,Key Ring,2,10.00,20.00
